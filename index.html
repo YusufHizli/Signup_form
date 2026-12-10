@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kayıt Ol</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <main class="card">
+    <header class="card__header">
+      <h1>Hesap oluştur</h1>
+      <p>Başlamak için bilgilerini gir.</p>
+    </header>
+
+    <form id="signup-form" class="form" novalidate>
+      <div class="field">
+        <label for="name">Ad</label>
+        <input id="name" name="name" type="text" autocomplete="name"
+               placeholder="Adınız Soyadınız" required maxlength="50"
+               aria-describedby="name-error">
+        <p id="name-error" class="field__error" aria-live="polite"></p>
+      </div>
+
+      <div class="field">
+        <label for="email">E-posta</label>
+        <input id="email" name="email" type="email" autocomplete="email"
+               placeholder="ornek@eposta.com" required
+               aria-describedby="email-error">
+        <p id="email-error" class="field__error" aria-live="polite"></p>
+      </div>
+
+      <div class="field">
+        <label for="password">Şifre</label>
+        <div class="field__control">
+          <input id="password" name="password" type="password" autocomplete="new-password"
+                 placeholder="••••••••" required minlength="8" maxlength="128"
+                 aria-describedby="password-hint password-error">
+          <button id="password-toggle" class="field__toggle" type="button"
+                  aria-pressed="false" aria-label="Şifreyi göster">Göster</button>
+        </div>
+        <p id="password-hint" class="field__hint">
+          En az 8 karakter; büyük harf, küçük harf ve rakam içermeli.
+        </p>
+        <p id="password-error" class="field__error" aria-live="polite"></p>
+      </div>
+
+      <button class="button" type="submit">Kayıt ol</button>
+
+      <p id="form-status" class="form__status" role="status"></p>
+    </form>
+  </main>
+</body>
+</html>

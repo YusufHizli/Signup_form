@@ -1,0 +1,13 @@
+{
+  "name": "signup-form",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Modern ve sade bir kullanıcı kayıt formu",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
